@@ -6794,6 +6794,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21173341675",
       "year": 2026
+    },
+    {
+      "date": "2026-12-07",
+      "hour": 16,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21257159396",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 7,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21265684098",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12306,6 +12324,15 @@
           "distance": 1580.7,
           "elevation_gain": 6.0,
           "moving_time": 1670.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            "21257159396"
+          ],
+          "count": 1,
+          "distance": 1561.3,
+          "elevation_gain": 7.0,
+          "moving_time": 1804.0
         }
       },
       "WeightTraining": {
@@ -13433,11 +13460,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3209.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21265684098"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2918.0
         }
       }
     }
   },
-  "generated_at": "2026-12-06T22:17:21.794866+00:00",
+  "generated_at": "2026-12-08T04:05:42.350904+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/139211075",
   "repo": "KingHempel/git-sweaty",
