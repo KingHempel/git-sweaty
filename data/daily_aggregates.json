@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:36:23.290900+00:00",
+  "generated_at": "2026-12-18T19:35:03.741349+00:00",
   "years": {
     "2024": {
       "Pilates": {
@@ -5555,6 +5555,15 @@
           "distance": 1560.7,
           "elevation_gain": 4.0,
           "moving_time": 1605.0
+        },
+        "2026-12-18": {
+          "activity_ids": [
+            "21385167724"
+          ],
+          "count": 1,
+          "distance": 1267.6,
+          "elevation_gain": 4.0,
+          "moving_time": 1306.0
         }
       },
       "WeightTraining": {
